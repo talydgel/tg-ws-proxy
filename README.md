@@ -135,4 +135,4 @@ Telegram Desktop → MTProto Proxy (127.0.0.1:1443) → WebSocket → Telegram D
 
 TG WS Proxy скачать, TG WS Proxy 1.12.0, tg-ws-proxy, прокси для Telegram, MTProto прокси, Telegram без VPN, Telegram не грузит фото и видео, обход блокировок Telegram, ускорение Telegram, WebSocket прокси, Cloudflare прокси, DPI bypass.
 
-_Обновлено: 21 December 2026_
+_Обновлено: 26 December 2026_
